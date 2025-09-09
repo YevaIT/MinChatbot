@@ -1,0 +1,58 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# DotNet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.cache/
+*.csproj.user
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+*.nuspec
+
+# Logs
+*.log
+
+# Others
+*.swp
+*.tmp
+*.bak
+*.DS_Store
+Thumbs.db
+
+# Test results
+TestResult*/
+*.coverage
+*.coveragexml
