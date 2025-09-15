@@ -12,6 +12,5 @@ public class ConversationState
     public DayOfWeek? Day { get; set; }
 }
 
-// NLG payloads
 public record ConfirmPayload(DayOfWeek Day, string Items);
 public record SchedulePayload(DayOfWeek Day, string Items);
